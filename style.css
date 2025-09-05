@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+section.header-content {
+  max-width: 610px;
+  margin: 64px auto 0 auto;
+  font-family: "Lexend Deca", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  text-align: center;
+  color: #252525;
+}
+
+.header-content h1 {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 120%;
+  text-align: center;
+  font-weight: 500;
+}
+
+.header-content h2 {
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 160%;
+  text-align: center;
+}
+
+button.btn-explore {
+  font-size: 18px;
+  font-weight: 500;
+  text-align: center;
+  border: none;
+  background-color: #252525;
+  color: #fff;
+  padding: 16px 32px;
+  border-radius: 18px;
+  width: 158px;
+  height: 54px;
+  margin-bottom: 54px;
+}
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(4, 316px);
+  grid-template-rows: repeat(2, 288px);
+  gap: 16px;
+  justify-content: center;
+  width: 1264px;
+  margin: 32px auto 0 auto;
+  margin-bottom: 98px;
+}
+
+.images img {
+  width: 316px;
+  height: 288px;
+  object-fit: cover;
+  display: block;
+}
